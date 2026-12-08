@@ -1,6 +1,6 @@
 cask "eipgam" do
-  version "0.2.1"
-  sha256 "eb6a2c1a0fc46c4b2224824dda65767a39a84cc3d620ea08485546398bf1feef"
+  version "0.2.2"
+  sha256 "48967fb2b3b8b9cd047f324ceb77e076111b630a3851ad518673638638528b6c"
 
   url "https://github.com/sichengchen/macos-release/releases/download/eipgam-v#{version}/eipgam-#{version}-universal.zip"
   name "eipgam"
